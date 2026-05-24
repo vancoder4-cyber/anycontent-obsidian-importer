@@ -254,9 +254,11 @@ class AnyContentVaultImporterPlugin extends obsidian.Plugin {
 	formatFilename(title, videoId, platform, author) {
 		const date = new Date().toISOString().slice(0, 10);
 		const fullTitle = title || "untitled";
-		// Douyin titles are often a long caption; truncate to first sentence or 40 chars
+		// Douyin titles are often a long caption; truncate to first sentence or 40 chars.
+		// Only Chinese sentence punctuation + newline — DON'T split on ASCII `.` because
+		// Chinese titles often contain decimals like "月入7.7万" that would be truncated.
 		const shortTitle = sanitizeFilename(
-			fullTitle.split(/[。！？\n.!?]/)[0].slice(0, 40)
+			fullTitle.split(/[。！？\n]/)[0].slice(0, 40)
 		);
 		const safeAuthor = author ? sanitizeFilename(author) : "unknown-author";
 		return sanitizeFilename(
@@ -669,7 +671,7 @@ function renderMarkdown(i) {
 	const fullTitle = (i.title || "").trim();
 	const shortTitle = (isArticle || i.platform === "youtube")
 		? fullTitle.slice(0, 100) || "Untitled"
-		: (fullTitle.split(/[。！？\n.!?]/)[0].slice(0, 80) || "Untitled");
+		: (fullTitle.split(/[。！？\n]/)[0].slice(0, 80) || "Untitled");
 
 	const fmLines = [
 		"---",

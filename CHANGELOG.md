@@ -4,6 +4,12 @@ All notable changes to this plugin are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-05-24
+
+### Fixed
+
+- Filename / display-title splitting no longer breaks on ASCII `.` — Chinese titles like "月入7.7万美元..." were being truncated to "月入7". The regex now only splits on `。！？` and newlines, matching the original 1.0.x behaviour.
+
 ## [1.0.0] - 2026-05-24
 
 ### Added
@@ -18,3 +24,4 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Settings tab with backend URL, API key, filename pattern, raw folder.
 
 [1.0.0]: https://github.com/vancoder4-cyber/anycontent-obsidian-importer/releases/tag/1.0.0
+[1.0.1]: https://github.com/vancoder4-cyber/anycontent-obsidian-importer/releases/tag/1.0.1

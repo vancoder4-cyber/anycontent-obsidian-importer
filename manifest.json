@@ -1,7 +1,7 @@
 {
 	"id": "anycontent-vault-importer",
 	"name": "AnyContent Vault Importer",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"minAppVersion": "1.4.0",
 	"description": "粘贴抖音 / TikTok / 微信公众号 / YouTube 链接，自动转录/提取/OCR 成 Markdown 并写入 vault。单一插件覆盖多平台，输出 AI-readable 文本。",
 	"author": "Coder4",

@@ -1,0 +1,12 @@
+# Dependencies / build (none needed for the hand-compiled main.js, but reserve)
+node_modules/
+dist/
+
+# Local notes / scratch
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Plugin runtime data (only present if the dir is dropped into a vault)
+data.json

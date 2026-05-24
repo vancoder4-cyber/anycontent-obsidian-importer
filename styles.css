@@ -1,0 +1,27 @@
+/* AnyContent Vault Importer styles */
+
+.anycontent-vault-importer-modal .setting-item {
+	border: none;
+	padding-top: 8px;
+	padding-bottom: 8px;
+}
+
+.anycontent-vault-importer-modal textarea {
+	width: 100%;
+	min-height: 80px;
+	font-family: var(--font-monospace);
+	font-size: 0.9em;
+}
+
+.anycontent-vault-importer-modal .button-row {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+	margin-top: 12px;
+}
+
+.anycontent-vault-importer-modal .status {
+	margin-top: 8px;
+	font-size: 0.85em;
+	color: var(--text-muted);
+}

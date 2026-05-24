@@ -21,7 +21,7 @@ Every imported note ships with a YAML frontmatter block (`title`, `source`, `aut
 Obsidian ── (HTTP, localhost only) ──> Python backend ── (ASR / OCR / scrape) ──> Markdown ──> vault
 ```
 
-This plugin is the Obsidian side only. The backend is a separate FastAPI service that you run locally — see [Coder4/anycontent-obsidian-backend](https://github.com/Coder4/anycontent-obsidian-backend).
+This plugin is the Obsidian side only. The backend is a separate FastAPI service that you run locally — see [vancoder4-cyber/anycontent-obsidian-backend](https://github.com/vancoder4-cyber/anycontent-obsidian-backend).
 
 The split keeps the plugin tiny (no Python / no `ffmpeg` bundled) and lets the heavy lifting (audio extraction, model inference, etc.) live in a dependency stack that's natural for that work.
 
@@ -34,13 +34,13 @@ Settings → Community plugins → Browse → search **AnyContent Vault Importer
 ### Manual / BRAT (until approved)
 
 1. Install [BRAT](https://github.com/TfTHacker/obsidian42-brat).
-2. BRAT → "Add Beta plugin" → paste `https://github.com/Coder4/anycontent-obsidian-importer`.
+2. BRAT → "Add Beta plugin" → paste `https://github.com/vancoder4-cyber/anycontent-obsidian-importer`.
 3. Enable the plugin in Settings → Community plugins.
 
 ### Run the backend
 
 ```bash
-git clone https://github.com/Coder4/anycontent-obsidian-backend
+git clone https://github.com/vancoder4-cyber/anycontent-obsidian-backend
 cd anycontent-obsidian-backend
 uv sync
 export API_KEY=sk-your-siliconflow-key   # free signup at https://cloud.siliconflow.cn/
@@ -95,7 +95,7 @@ Minimum Obsidian: 1.4.0.
 
 ## Contributing
 
-Issues and PRs welcome. Source: <https://github.com/Coder4/anycontent-obsidian-importer>.
+Issues and PRs welcome. Source: <https://github.com/vancoder4-cyber/anycontent-obsidian-importer>.
 
 ## License
 

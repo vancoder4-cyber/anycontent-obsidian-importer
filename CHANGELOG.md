@@ -17,4 +17,4 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Optional local download of no-watermark MP4 for video posts.
 - Settings tab with backend URL, API key, filename pattern, raw folder.
 
-[1.0.0]: https://github.com/Coder4/anycontent-obsidian-importer/releases/tag/1.0.0
+[1.0.0]: https://github.com/vancoder4-cyber/anycontent-obsidian-importer/releases/tag/1.0.0

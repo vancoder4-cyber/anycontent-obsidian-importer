@@ -5,7 +5,7 @@
  * sends it to a local backend that transcribes (ASR / OCR / scrape) the content
  * and writes a clean Markdown note into your vault.
  *
- * Backend repo: https://github.com/Coder4/anycontent-obsidian-backend
+ * Backend repo: https://github.com/vancoder4-cyber/anycontent-obsidian-backend
  */
 "use strict";
 
@@ -578,7 +578,7 @@ class AnyContentVaultImporterSettingTab extends obsidian.PluginSettingTab {
 		const code = help.createEl("pre");
 		code.createEl("code", {
 			text: [
-				"git clone https://github.com/Coder4/anycontent-obsidian-backend",
+				"git clone https://github.com/vancoder4-cyber/anycontent-obsidian-backend",
 				"cd anycontent-obsidian-backend",
 				"uv sync",
 				"export API_KEY=sk-your-siliconflow-key",

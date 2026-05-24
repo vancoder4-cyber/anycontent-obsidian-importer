@@ -4,6 +4,13 @@ All notable changes to this plugin are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.2] - 2026-05-24
+
+### Changed
+
+- `manifest.json` description rewritten in English so it reads naturally to the international Obsidian community. The previous Chinese description still ships in the README.
+- Description now ends with an ASCII `.` instead of a Chinese `。`, clearing the only warning from the Obsidian Community directory automated review.
+
 ## [1.0.1] - 2026-05-24
 
 ### Fixed
@@ -25,3 +32,4 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 [1.0.0]: https://github.com/vancoder4-cyber/anycontent-obsidian-importer/releases/tag/1.0.0
 [1.0.1]: https://github.com/vancoder4-cyber/anycontent-obsidian-importer/releases/tag/1.0.1
+[1.0.2]: https://github.com/vancoder4-cyber/anycontent-obsidian-importer/releases/tag/1.0.2
